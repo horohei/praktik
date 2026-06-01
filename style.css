@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+header {
+    background-color: #0056b3;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0vh;
+}
+footer {
+    background-color: #002246;
+    color: white;
+    padding: 15px 20px;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+header h1 {
+    font-size: 24px;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+}
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    fill: white;
+    transition: transform 0.3s ease;
+}
+.logo-container:hover .logo-icon {
+    transform: translateX(3px);
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.main-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.route-card {
+    background: white;
+    border-left: 5px solid #ffc107;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.route-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.route-number {
+    background: #0056b3;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+.btn:hover { background: #218838; }
+.btn-danger { background: #dc3545; }
+.btn-danger:hover { background: #c82333; }
+
+/* Стили для форм */
+.auth-box {
+    background: white;
+    padding: 30px;
+    max-width: 450px;
+    margin: 80px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; }
+.form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+.error { color: #721c24; background: #f8d7da; padding: 10px; margin-bottom: 15px; border-radius: 4px; }
+.success { color: #155724; background: #d4edda; padding: 10px; margin-bottom: 15px; border-radius: 4px; }
+
+/* --- Обновленные стили для четких границ в корзине --- */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse; /* Убирает двойные рамки */
+    background: white;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border: 2px solid #0056b3; /* Общая внешняя рамка таблицы */
+}
+
+.cart-table th {
+    background-color: #0056b3;
+    color: white;
+    padding: 14px 15px;
+    text-align: left;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-bottom: 3px solid #004085; /* Жирная граница под шапкой */
+}
+
+.cart-table td {
+    padding: 15px 15px;
+    text-align: left;
+    color: #333;
+    /* Четкая темно-серая граница между всеми ячейками */
+    border-bottom: 2px solid #cbd5e1; 
+    border-right: 1px solid #e2e8f0; 
+}
+
+/* Окрашиваем каждую четную строку в светло-серый цвет (эффект зебры) */
+.cart-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Подсветка строки при наведении мыши для удобства */
+.cart-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Убираем правую границу у последней колонки, чтобы выглядело аккуратно */
+.cart-table th:last-child, .cart-table td:last-child {
+    border-right: none;
+}
+
+.total-box {
+    background: white;
+    padding: 20px;
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.badge {
+    background: #dc3545;
+    color: white;
+    padding: 2px 7px;
+    border-radius: 50%;
+    font-size: 12px;
+    vertical-align: top;
+    margin-left: 2px;
+}
